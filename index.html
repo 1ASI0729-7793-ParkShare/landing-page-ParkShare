@@ -246,51 +246,56 @@
             <div>1080P HD · ACME INDUSTRIES</div>
           </div>
 
-          <div class="video-screen-body">
-            <div class="play-btn-large" onclick="playDemoVideo('ACME Industries - About the Team')"></div>
-            <div class="video-subtitle">ACME INDUSTRIES · SOFTWARE ENGINEERING</div>
-            <h3 class="video-title" data-i18n="video1.title">About the Team: Development Process & Urban Vision</h3>
-            <p class="video-description" data-i18n="video1.desc">A comprehensive walkthrough of our agile team dynamics, sprint iterations, geospatial architecture, and collaborative urban parking validation.</p>
+          <div class="video-screen-body" style="padding:0; overflow:hidden;">
+            <iframe
+              width="100%"
+              height="100%"
+              style="aspect-ratio:16/9; display:block; border:0;"
+              src="https://www.youtube.com/embed/G6Fb8LjQc7Y"
+              title="ACME industries - About the team"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
           </div>
 
           <div class="video-meta-footer">
             <div class="meta-group">
               <div class="meta-item">
                 <span class="meta-label" data-i18n="video.duration">DURATION</span>
-                <span class="meta-val">03:30 min</span>
+                <span class="meta-val">05:14 min</span>
               </div>
               <div class="meta-item">
                 <span class="meta-label" data-i18n="video.methodology">METHODOLOGY</span>
-                <span class="meta-val">Scrum & Lean UX</span>
+                <span class="meta-val">Scrum &amp; Lean UX</span>
               </div>
               <div class="meta-item">
                 <span class="meta-label" data-i18n="video.specialization">SPECIALIZATION</span>
-                <span class="meta-val">Web & Smart Mobility</span>
+                <span class="meta-val">Web &amp; Smart Mobility</span>
               </div>
             </div>
-            <a href="#" class="video-link" onclick="event.preventDefault(); playDemoVideo('ACME Industries')"><span data-i18n="video1.link">Explore team profile & mission</span> &rarr;</a>
+            <a href="http://www.youtube.com/watch?v=G6Fb8LjQc7Y" target="_blank" rel="noopener noreferrer" class="video-link"><span data-i18n="video1.link">Explore team profile &amp; mission</span> &rarr;</a>
           </div>
         </div>
 
         <!-- Video Player Card 2: ParkShare / Official Demo -->
         <div class="video-card">
-  <div class="video-header-bar">
-    <div><span class="video-live-dot"></span><span data-i18n="video2.headerLeft">OFFICIAL DEMO VIDEO</span></div>
-    <div>HD · PARKSHARE PROTOCOL</div>
-  </div>
+          <div class="video-header-bar">
+            <div><span class="video-live-dot"></span><span data-i18n="video2.headerLeft">OFFICIAL DEMO VIDEO</span></div>
+            <div>HD · PARKSHARE PROTOCOL</div>
+          </div>
 
-  <div class="video-screen-body" style="padding:0; overflow:hidden;">
-    <iframe
-      width="100%"
-      height="100%"
-      style="aspect-ratio:16/9; display:block; border:0;"
-      src="https://www.youtube.com/embed/CDJ3CpESB9U"
-      title="ParkShare: Official Presentation and Needs Validation"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-  </div>
-</div>
+          <div class="video-screen-body" style="padding:0; overflow:hidden;">
+            <iframe
+              width="100%"
+              height="100%"
+              style="aspect-ratio:16/9; display:block; border:0;"
+              src="https://www.youtube.com/embed/CDJ3CpESB9U"
+              title="ParkShare: Official Presentation and Needs Validation"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
 
       </div>
     </div>
@@ -597,67 +602,5 @@
   <!-- ==========================================================================
        MODALS & TOASTS
        ========================================================================== -->
-  <!-- Generic Action Modal -->
-  <div class="modal-overlay" id="action-modal">
-    <div class="modal-box">
-      <h3 id="modal-title" style="margin-bottom: 12px; color: var(--color-primary-dark);">Reserve Parking</h3>
-      <p id="modal-body" style="margin-bottom: 20px; color: #4B5563;">You are requesting a spot at this garage. Proceed to confirm?</p>
-      <div style="display: flex; gap: 12px; justify-content: flex-end;">
-        <button class="btn btn-secondary" onclick="closeModal('action-modal')" data-i18n="btn.cancel">Cancel</button>
-        <button class="btn btn-primary" id="modal-confirm-btn" onclick="confirmModalAction()" data-i18n="btn.confirm">Confirm Reservation</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Register Modal -->
-  <div class="modal-overlay" id="register-modal">
-    <div class="modal-box">
-      <h3 style="margin-bottom: 16px; color: var(--color-primary-dark);" data-i18n="btn.register">Register Now</h3>
-      <div class="form-group">
-        <label>Full Name</label>
-        <input type="text" class="form-control" placeholder="Juan Pérez">
-      </div>
-      <div class="form-group">
-        <label>Email</label>
-        <input type="email" class="form-control" placeholder="user@domain.com">
-      </div>
-      <div class="form-group">
-        <label>Role</label>
-        <select class="form-control">
-          <option>Driver</option>
-          <option>Garage Owner</option>
-        </select>
-      </div>
-      <div style="display: flex; gap: 12px; justify-content: flex-end; margin-top: 20px;">
-        <button class="btn btn-secondary" onclick="closeModal('register-modal')" data-i18n="btn.cancel">Cancel</button>
-        <button class="btn btn-primary" onclick="closeModal('register-modal'); showToast('Account successfully created!');" data-i18n="btn.register">Register</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Terms & Conditions Modal -->
-  <div class="modal-overlay" id="terms-modal">
-    <div class="modal-box modal-lg">
-      <h3 style="margin-bottom: 16px; color: var(--color-primary-dark);" data-i18n="terms.title">Terms & Conditions</h3>
-      <div class="terms-content">
-        <p data-i18n="terms.body1">Welcome to Proyect-Park-Share. By accessing or using our platform, you agree to comply with and be bound by the following terms and conditions.</p>
-        <h4 style="margin: 12px 0 6px; color: var(--color-primary-dark);" data-i18n="terms.sub1">1. User Account & Security</h4>
-        <p data-i18n="terms.body2">Users must provide accurate information when registering. You are responsible for maintaining the confidentiality of your account credentials and all activities under your account.</p>
-        <h4 style="margin: 12px 0 6px; color: var(--color-primary-dark);" data-i18n="terms.sub2">2. Parking Reservations & Payments</h4>
-        <p data-i18n="terms.body3">Bookings are subject to spot availability. Drivers agree to pay the calculated hourly rate, and parking owners agree to keep their available timeframes updated.</p>
-        <h4 style="margin: 12px 0 6px; color: var(--color-primary-dark);" data-i18n="terms.sub3">3. Verification & Compliance</h4>
-        <p data-i18n="terms.body4">Both drivers and garage owners must complete document verification to ensure trust and security across the platform network.</p>
-      </div>
-      <div style="display: flex; justify-content: flex-end; margin-top: 20px;">
-        <button class="btn btn-primary" onclick="closeModal('terms-modal')" data-i18n="terms.btnClose">Accept & Close</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Container -->
-  <div class="toast-container" id="toast-container"></div>
-
-  <!-- JavaScript (traducciones, calculadora, modales y navbar) -->
-  <script src="script.js" defer></script>
 </body>
 </html>
